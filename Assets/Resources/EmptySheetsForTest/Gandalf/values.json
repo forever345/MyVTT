@@ -1,0 +1,20 @@
+{
+    "items": [
+        {
+            "key": "Name",
+            "value": "Gandalf"
+        },
+        {
+            "key": "HP",
+            "value": "2"
+        },
+        {
+            "key": "MaxHP",
+            "value": "2"
+        },
+        {
+            "key": "Initiative",
+            "value": "2"
+        }
+    ]
+}

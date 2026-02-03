@@ -1,0 +1,24 @@
+{
+    "items": [
+        {
+            "key": "Name",
+            "value": "TestExport"
+        },
+        {
+            "key": "HP",
+            "value": "5"
+        },
+        {
+            "key": "MaxHP",
+            "value": "5"
+        },
+        {
+            "key": "Initiative",
+            "value": "5"
+        },
+        {
+            "key": "Dex",
+            "value": "15"
+        }
+    ]
+}

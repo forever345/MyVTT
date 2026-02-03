@@ -1,0 +1,12 @@
+{
+    "version": 1,
+    "actorName": "TestExport",
+    "templateName": "",
+    "layoutMode": "snapshot",
+    "portrait": "assets/portrait.png",
+    "pages": [
+        "assets/sheets/page_001.png",
+        "assets/sheets/page_002.png"
+    ],
+    "notes": ""
+}

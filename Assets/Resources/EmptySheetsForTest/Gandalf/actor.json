@@ -1,0 +1,11 @@
+{
+    "version": 1,
+    "actorName": "Gandalf",
+    "templateName": "",
+    "layoutMode": "snapshot",
+    "portrait": "assets/portrait.png",
+    "pages": [
+        "assets/sheets/page_001.png"
+    ],
+    "notes": ""
+}
