@@ -1,0 +1,67 @@
+# ===============================
+# Unity generated folders
+# ===============================
+Library/
+Temp/
+Obj/
+Build/
+Builds/
+Logs/
+UserSettings/
+MemoryCaptures/
+
+# ===============================
+# Visual Studio / Rider
+# ===============================
+.vs/
+.vscode/
+.idea/
+.vsconfig
+*.csproj
+*.sln
+*.user
+*.userprefs
+*.pidb
+*.booproj
+
+# ===============================
+# OS generated
+# ===============================
+.DS_Store
+Thumbs.db
+
+# ===============================
+# Unity cache / meta
+# ===============================
+*.tmp
+*.log
+
+# ===============================
+# Game-specific runtime data
+# ===============================
+_GameSaves/
+
+# ===============================
+# Unity recovery / autosave
+# ===============================
+Assets/_Recovery/
+
+# ===============================
+# Large image assets (excluded to keep repo code-focused)
+# ===============================
+Assets/Resources/**/*.png
+Assets/Resources/**/*.jpg
+Assets/Resources/**/*.jpeg
+
+# ===============================
+# Large third-party / content assets (excluded from repo)
+# ===============================
+Assets/Collection Dice set for role-playing games/
+Assets/Resources/CompendiumResources/
+
+# ===============================
+# Do NOT ignore these
+# ===============================
+!Assets/
+!Packages/
+!ProjectSettings/
