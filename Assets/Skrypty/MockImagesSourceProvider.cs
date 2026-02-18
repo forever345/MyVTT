@@ -16,7 +16,7 @@ public class MockImagesSourceProvider : MonoBehaviour, IPdfSourceProvider
 
     // Cache listy plików / metadanych per źródło
     private readonly Dictionary<string, List<string>> _sourcePages = new();
-    private readonly Dictionary<string, PdfMeta> _sourceMeta = new();
+    private readonly Dictionary<string, PdfMeta> _sourceMeta = new(); 
 
     public void Init(string root)
     {
